@@ -6,7 +6,7 @@ public class DigitalProduct extends Product implements Discountable{
     private String downloadUrl;
     private double fileSizeMB;
 
-    public DigitalProduct() {
+    public DigitalProduct(Long o, String name, double price, String downloadUrl, double fileSizeMB) {
 
     }
     public DigitalProduct (long id, String name, double price, String downloadUrl, double fileSizeMB){

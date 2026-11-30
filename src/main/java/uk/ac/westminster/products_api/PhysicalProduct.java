@@ -6,7 +6,7 @@ public class PhysicalProduct extends Product implements Discountable {
     private double weightKg;
     private String dimentions;
 
-    public PhysicalProduct(){
+    public PhysicalProduct(Long o, String name, double price, double weightKg, String dimentions){
     }
     
     public PhysicalProduct(long id,String name,double price,double weightKg, String dimentions){
