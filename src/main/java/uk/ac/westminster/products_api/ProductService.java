@@ -1,9 +1,7 @@
 package uk.ac.westminster.products_api;
-
 import org.springframework.stereotype.Service;
-
+import uk.ac.westminster.products_api.exception.ProductNotFoundException;
 import uk.ac.westminster.products_api.repository.ProductRepository;
-
 import java.util.*;
 
 @Service
